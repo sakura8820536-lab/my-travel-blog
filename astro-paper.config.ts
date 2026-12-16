@@ -18,7 +18,7 @@ export default defineAstroPaperConfig({
     dynamicOgImage: false,
     showArchives: true,
     showBackButton: true,
-    editPost: { enabled: false, url: "https://github.com/sakura8820536-lab/my-travel-blog/edit/main/" },
+    editPost: { enabled: false },
     search: "pagefind",
     toc: true,
   },

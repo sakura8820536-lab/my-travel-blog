@@ -10,25 +10,25 @@
   --font-app: var(--font-google-sans-code);
 }
 
-/* Light theme values */
+/* Light theme values: calm sky and mountain tones */
 :root,
 [data-theme="light"] {
-  --background: #fdfdfd;
-  --foreground: #282728;
-  --accent: #006cac;
+  --background: #fbfaf7;
+  --foreground: #1f2a2e;
+  --accent: #0f766e;
   --accent-foreground: #ffffff;
-  --muted: #e6e6e6;
-  --muted-foreground: #6b7280;
-  --border: #ece9e9;
+  --muted: #e8efec;
+  --muted-foreground: #5f6f6a;
+  --border: #dde5e0;
 }
 
 /* Dark theme values */
 [data-theme="dark"] {
-  --background: #212737;
-  --foreground: #eaedf3;
-  --accent: #ff6b01;
-  --accent-foreground: #ffffff;
-  --muted: #343f60;
-  --muted-foreground: #afb9ca;
-  --border: #ab4b08;
+  --background: #14201f;
+  --foreground: #e6efec;
+  --accent: #5eead4;
+  --accent-foreground: #0b1514;
+  --muted: #243633;
+  --muted-foreground: #a8bcb6;
+  --border: #2e4541;
 }

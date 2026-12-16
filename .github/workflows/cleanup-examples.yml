@@ -1,0 +1,17 @@
+name: Cleanup examples
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Remove example posts
+        run: |
+          rm -rf src/content/posts/_releases src/content/posts/_color-schemes
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Remove AstroPaper example posts"
+          git push

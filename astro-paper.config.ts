@@ -12,24 +12,16 @@ export default defineAstroPaperConfig({
     timezone: "Asia/Shanghai",
     dir: "ltr",
   },
-  posts: {
-    perPage: 4,
-    perIndex: 4,
-  },
+  posts: { perPage: 4, perIndex: 4 },
   features: {
     lightAndDarkMode: true,
-    dynamicOgImage: true,
+    dynamicOgImage: false,
     showArchives: true,
     showBackButton: true,
-    editPost: {
-      enabled: false,
-      url: "https://github.com/sakura8820536-lab/my-travel-blog/edit/main/",
-    },
+    editPost: { enabled: false, url: "https://github.com/sakura8820536-lab/my-travel-blog/edit/main/" },
     search: "pagefind",
     toc: true,
   },
-  socials: [
-    { name: "github", url: "https://github.com/sakura8820536-lab" },
-  ],
+  socials: [{ name: "github", url: "https://github.com/sakura8820536-lab" }],
   shareLinks: [],
 });
